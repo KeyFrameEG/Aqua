@@ -1,0 +1,13 @@
+@if (content.loading()) {
+  <div class="loader"><div><img class="loader-logo" src="img/logo.png" alt="Aqua Fun"><div class="spinner"></div></div></div>
+}
+@if (content.error(); as err) {
+  <div class="loader"><div class="error-box"><h3>Something went wrong</h3><p>{{ err }}</p></div></div>
+}
+@if (content.data(); as d) {
+  <af-header />
+  <main>
+    <router-outlet />
+  </main>
+  <af-footer [data]="d.footer" />
+}

@@ -1,0 +1,8 @@
+<section class="section why" id="why"><div class="container">
+  <div class="section-head"><span class="eyebrow">{{ data().eyebrow }}</span><h2>{{ data().title }}</h2><p>{{ data().text }}</p></div>
+  <div class="why-grid">
+    @for (w of data().cards; track w.title; let i = $index) {
+      <article class="why-card"><span class="icon">{{ pad(i + 1) }}</span><h3>{{ w.title }}</h3><p>{{ w.text }}</p></article>
+    }
+  </div>
+</div></section>

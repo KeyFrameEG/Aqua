@@ -1,0 +1,12 @@
+<section class="section reviews" id="reviews"><div class="container">
+  <div class="section-head"><span class="eyebrow">{{ data().eyebrow }}</span><h2>{{ data().title }}</h2><p>{{ data().text }}</p></div>
+  <div class="review-grid">
+    @for (r of data().items; track $index) {
+      <article class="review-card">
+        <div class="stars">@for (s of stars(r.stars); track $index) { <span>★</span> }</div>
+        <blockquote>“{{ r.quote }}”</blockquote><footer>{{ r.author }}</footer>
+      </article>
+    }
+  </div>
+  <p class="review-note">{{ data().note }}</p>
+</div></section>

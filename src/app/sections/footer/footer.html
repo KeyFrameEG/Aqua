@@ -1,0 +1,21 @@
+<footer class="footer"><div class="container">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" routerLink="/" fragment="home" style="color:#fff"><img class="brand-logo" src="img/logo-emblem.png" alt="Aqua Fun logo"><span>{{ site().brand }}<small>{{ site().brandSub }}</small></span></a>
+      <p style="max-width:360px;font-size:.86rem">{{ data().about }}</p>
+      <af-social variant="footer" />
+    </div>
+    @for (col of data().columns; track col.title) {
+      <div><h4>{{ col.title }}</h4>@for (l of col.links; track l.label) { <a routerLink="/" [fragment]="l.href.slice(1)">{{ l.label }}</a> }</div>
+    }
+    <div>
+      <h4>{{ data().contactTitle }}</h4>
+      <a href="#" (click)="wa($event)">{{ ui()['whatsappLabel'] }}: <bdi dir="ltr">{{ site().whatsappNumber || ui()['addNumber'] }}</bdi></a>
+      @if (site().email) { <a [href]="'mailto:' + site().email">{{ ui()['emailLabel'] }}: {{ site().email }}</a> } @else { <a routerLink="/" fragment="contact">{{ ui()['emailLabel'] }}: {{ ui()['addEmail'] }}</a> }
+      <!-- @if (site().mapsLink) { <a [href]="site().mapsLink" target="_blank" rel="noopener">{{ ui()['mapsLabel'] }}: {{ ui()['mapsView'] }}</a> } @else { <a href="#contact">{{ ui()['mapsLabel'] }}: {{ ui()['addLink'] }}</a> } -->
+      <a routerLink="/" fragment="contact">{{ ui()['hoursLabel'] }}: {{ site().workingHours || ui()['confirm'] }}</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>{{ data().copyright }}</span><span>{{ data().legal }}</span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn btn-primary" routerLink="/" fragment="contact">{{ ui()['bookNow'] }}</a><a class="btn btn-outline" href="#" (click)="wa($event)">{{ ui()['whatsapp'] }}</a></div>

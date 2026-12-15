@@ -1,0 +1,677 @@
+{
+  "site": {
+    "title": "Aqua Fun Diving | Start Your Diving Journey",
+    "brand": "AQUA FUN",
+    "brandSub": "DIVING",
+    "tagline": "Professional diving experiences for every level",
+    "languages": [
+      "EN",
+      "RU",
+      "IT",
+      "AR"
+    ],
+    "whatsappNumber": "",
+    "email": "",
+    "mapsLink": "",
+    "workingHours": "",
+    "available": [
+      "en",
+      "ar"
+    ],
+    "social": [
+      {
+        "name": "facebook",
+        "label": "Facebook",
+        "url": "https://facebook.com/aquafundiving"
+      },
+      {
+        "name": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/aquafundiving"
+      },
+      {
+        "name": "tiktok",
+        "label": "TikTok",
+        "url": "https://tiktok.com/@Aquafun4"
+      }
+    ]
+  },
+  "nav": [
+    {
+      "label": "Courses",
+      "href": "#courses"
+    },
+    {
+      "label": "Experiences",
+      "href": "#experiences"
+    },
+    {
+      "label": "Gallery",
+      "href": "#gallery"
+    },
+    {
+      "label": "Why Aqua Fun",
+      "href": "#why"
+    },
+    {
+      "label": "Reviews",
+      "href": "#reviews"
+    },
+    {
+      "label": "FAQs",
+      "href": "#faq"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "autoplayMs": 6500,
+    "slides": [
+      {
+        "type": "offer",
+        "badge": "Limited time",
+        "title": "CHRISTMAS & NEW YEAR SPECIAL OFFER!",
+        "text": "Make your next adventure unforgettable!",
+        "note": "Offer valid until January 31, 2027.",
+        "cta": {
+          "label": "Claim this offer",
+          "href": "#contact"
+        },
+        "cta2": {
+          "label": "Chat on WhatsApp",
+          "action": "whatsapp"
+        }
+      },
+      {
+        "eyebrow": "Aqua Fun Diving",
+        "title": "Start Your Diving Journey",
+        "text": "From your first underwater experience to professional diving courses and daily dives, we help you choose the right experience for your level, goals and travel dates.",
+        "cta": {
+          "label": "Check Courses & Availability",
+          "href": "#courses"
+        },
+        "cta2": {
+          "label": "Chat on WhatsApp",
+          "action": "whatsapp"
+        },
+        "trust": [
+          "All experience levels",
+          "Friendly instructors",
+          "Four languages",
+          "Shore & boat dives"
+        ]
+      },
+      {
+        "eyebrow": "First time diving?",
+        "title": "Try Scuba Diving. No Experience Needed",
+        "text": "Take your first breaths underwater with a professional instructor beside you every step of the way.",
+        "cta": {
+          "label": "Try Your First Dive",
+          "href": "#experiences"
+        },
+        "cta2": {
+          "label": "Explore Open Water",
+          "href": "#open-water"
+        }
+      },
+      {
+        "eyebrow": "Certified divers",
+        "title": "Dive the Red Sea Every Day",
+        "text": "Choose shore dives or daily boat trips, based on your certification, the weather and your travel dates.",
+        "cta": {
+          "label": "Plan Your Dives",
+          "href": "#experiences"
+        },
+        "cta2": {
+          "label": "Get Availability & Price",
+          "href": "#contact"
+        }
+      }
+    ]
+  },
+  "booking": {
+    "title": "Find the right diving option",
+    "text": "Share your level and dates. Our team will recommend the most suitable experience.",
+    "levels": [
+      "First time",
+      "Open Water",
+      "Advanced",
+      "Certified diver"
+    ],
+    "services": [
+      "Open Water Course",
+      "Advanced Course",
+      "Discover Scuba",
+      "Daily Dives"
+    ],
+    "button": "Get Availability & Price"
+  },
+  "choose": {
+    "eyebrow": "Choose your experience",
+    "title": "Which diving experience is right for you?",
+    "text": "Start with a first dive, earn your certification, continue your education or explore the Red Sea as a certified diver.",
+    "cards": [
+      {
+        "tag": "01 · FIRST TIME",
+        "title": "Discover Scuba Diving",
+        "text": "Try scuba diving with direct professional instructor guidance. No previous experience required.",
+        "points": [
+          "Equipment briefing",
+          "Step-by-step support",
+          "No certification needed"
+        ],
+        "cta": "Try Your First Dive →",
+        "href": "#contact"
+      },
+      {
+        "tag": "02 · MOST POPULAR",
+        "title": "Open Water Diver",
+        "text": "Learn the essential knowledge and practical skills required to become a certified diver.",
+        "points": [
+          "Theory and practice",
+          "Open-water dives",
+          "Certification pathway"
+        ],
+        "cta": "Explore Open Water →",
+        "href": "#open-water",
+        "featured": true
+      },
+      {
+        "tag": "03 · NEXT LEVEL",
+        "title": "Advanced Open Water",
+        "text": "Build your skills, gain more experience and take the next step after Open Water.",
+        "points": [
+          "Instructor-guided training",
+          "Skill development",
+          "More dive experience"
+        ],
+        "cta": "Explore Advanced →",
+        "href": "#training"
+      },
+      {
+        "tag": "04 · CERTIFIED DIVERS",
+        "title": "Daily Dives",
+        "text": "Explore available shore and boat diving options based on your certification and travel dates.",
+        "points": [
+          "Shore diving",
+          "Daily boat trips",
+          "Flexible options"
+        ],
+        "cta": "Plan Your Dives →",
+        "href": "#experiences"
+      }
+    ]
+  },
+  "openWater": {
+    "eyebrow": "Beginner course",
+    "title": "Your first step to becoming a certified diver",
+    "text": "Gain the knowledge, practical skills and underwater experience needed to begin your diving journey with confidence.",
+    "info": [
+      {
+        "k": "Experience",
+        "v": "Not required"
+      },
+      {
+        "k": "Language",
+        "v": "EN · RU · IT · AR"
+      },
+      {
+        "k": "Duration",
+        "v": "Confirm with team"
+      },
+      {
+        "k": "Equipment",
+        "v": "Confirm package"
+      },
+      {
+        "k": "Certification",
+        "v": "After requirements"
+      }
+    ],
+    "cta": {
+      "label": "Check Open Water Dates",
+      "href": "#contact"
+    },
+    "learnTitle": "What you will learn",
+    "learn": [
+      "Use scuba equipment",
+      "Underwater signals",
+      "Safety procedures",
+      "Movement control",
+      "Dive preparation",
+      "Buddy diving"
+    ],
+    "steps": [
+      {
+        "title": "Learn the basics",
+        "text": "Understand the main principles, equipment and safety procedures."
+      },
+      {
+        "title": "Practice with your instructor",
+        "text": "Learn and practice the required skills in a controlled environment."
+      },
+      {
+        "title": "Complete your open-water dives",
+        "text": "Apply your knowledge during instructor-guided dives."
+      },
+      {
+        "title": "Complete the requirements",
+        "text": "Finish the course and begin your journey as a certified diver."
+      }
+    ]
+  },
+  "training": {
+    "eyebrow": "Continue learning",
+    "title": "Build your skills. Dive with more confidence.",
+    "text": "Your Open Water certification is only the beginning. Continue your training with instructor-guided options for your next level.",
+    "path": [
+      {
+        "label": "Discover Scuba"
+      },
+      {
+        "label": "Open Water",
+        "active": true
+      },
+      {
+        "label": "Advanced"
+      },
+      {
+        "label": "EFR"
+      },
+      {
+        "label": "Rescue"
+      },
+      {
+        "label": "Specialties"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Advanced Open Water",
+        "text": "Develop your experience through guided training and new diving skills.",
+        "cta": "Ask about Advanced →"
+      },
+      {
+        "title": "Emergency First Response",
+        "text": "Learn primary care, secondary care and practical emergency response skills.",
+        "cta": "Explore EFR →"
+      },
+      {
+        "title": "Rescue Diver",
+        "text": "Improve awareness and learn how to identify and respond to potential problems.",
+        "cta": "Ask about Rescue →"
+      },
+      {
+        "title": "Specialty Courses",
+        "text": "Night diving, wreck diving, buoyancy and other available specialties.",
+        "cta": "View Specialties →"
+      }
+    ]
+  },
+  "experiences": {
+    "eyebrow": "More ways to dive",
+    "title": "Experience the Red Sea your way",
+    "text": "Choose from first-time diving experiences, shore dives and daily boat trips based on your level and availability.",
+    "cards": [
+      {
+        "tag": "BEGINNER FRIENDLY",
+        "title": "Discover Scuba Diving",
+        "text": "Clear instructions, direct instructor support and a memorable first underwater experience.",
+        "cta": "Book My First Dive",
+        "button": true
+      },
+      {
+        "tag": "FLEXIBLE ACCESS",
+        "title": "Shore Dives",
+        "text": "Convenient options for first-time divers, training dives and certified divers.",
+        "cta": "Check Shore Options →"
+      },
+      {
+        "tag": "FULL-DAY EXPERIENCE",
+        "title": "Daily Boat Trips",
+        "text": "Explore selected dive locations with the Aqua Fun team.",
+        "cta": "Check Boat Availability →"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why Aqua Fun",
+    "title": "Professional guidance with a friendly, personal experience",
+    "text": "Feel prepared, comfortable and supported from the first message to the end of your dive.",
+    "cards": [
+      {
+        "title": "Professional Team",
+        "text": "Clear guidance for first-time divers, students and certified divers."
+      },
+      {
+        "title": "Beginner Friendly",
+        "text": "Step-by-step explanations with the time and support you need."
+      },
+      {
+        "title": "Safety Focused",
+        "text": "Equipment checks, clear briefings, hand signals and suitable dive plans."
+      },
+      {
+        "title": "Every Experience Level",
+        "text": "From a first dive and certification to advanced training and daily dives."
+      },
+      {
+        "title": "Multiple Languages",
+        "text": "English, Russian, Italian or Arabic, subject to team availability."
+      },
+      {
+        "title": "Extra Services",
+        "text": "Equipment rental, sales, underwater photography and selected packages."
+      }
+    ]
+  },
+  "packages": {
+    "eyebrow": "Complete your trip",
+    "title": "Everything you need for a better diving trip",
+    "text": "Combine your course or dives with selected accommodation, equipment and additional services.",
+    "visualText": "RED SEA",
+    "floating": [
+      {
+        "title": "Diving + Stay",
+        "text": "Selected accommodation options"
+      },
+      {
+        "title": "Equipment Rental",
+        "text": "Confirm what you need"
+      },
+      {
+        "title": "Underwater Media",
+        "text": "Photo and video options"
+      }
+    ],
+    "items": [
+      {
+        "title": "Dive Locations",
+        "text": "Options based on weather, diver experience and daily availability."
+      },
+      {
+        "title": "Accommodation & Diving",
+        "text": "Explore course, daily dive, couple, group and customized packages."
+      },
+      {
+        "title": "Equipment Rental",
+        "text": "Tell us what you need and we will confirm availability and charges."
+      },
+      {
+        "title": "Underwater Photography",
+        "text": "Ask whether photo and video services are available for your experience."
+      }
+    ],
+    "cta": {
+      "label": "Build My Diving Package",
+      "href": "#contact"
+    }
+  },
+  "reviews": {
+    "eyebrow": "Guest experiences",
+    "title": "Real guests. Real experiences. Real memories.",
+    "text": "Publish only verified reviews from Google Maps, TripAdvisor or confirmed social profiles.",
+    "items": [
+      {
+        "stars": 5,
+        "quote": "Add a short verified review from a first-time diving guest here.",
+        "author": "Guest name · Country · Review platform"
+      },
+      {
+        "stars": 5,
+        "quote": "Add a verified Open Water or Advanced student review here.",
+        "author": "Guest name · Course · Review platform"
+      },
+      {
+        "stars": 5,
+        "quote": "Add a verified review mentioning the team, safety or organization here.",
+        "author": "Guest name · Daily dives · Review platform"
+      }
+    ],
+    "note": "Content note: Replace placeholders with verified review text and approved guest images before publication."
+  },
+  "faq": {
+    "eyebrow": "Before you dive",
+    "title": "Everything you need to know",
+    "text": "Clear answers to the most common questions before booking.",
+    "items": [
+      {
+        "q": "Do I need previous diving experience?",
+        "a": "No previous experience is required for Discover Scuba or beginner-level Open Water training. Eligibility and medical requirements must be confirmed."
+      },
+      {
+        "q": "Discover Scuba or Open Water?",
+        "a": "Discover Scuba is a first diving experience. Open Water is a complete training course designed to qualify you as a certified diver after completing all requirements."
+      },
+      {
+        "q": "How long does the Open Water course take?",
+        "a": "The duration depends on the training schedule and certification requirements. Share your travel dates to receive available options."
+      },
+      {
+        "q": "Is diving equipment included?",
+        "a": "Equipment inclusion depends on the selected course or package. All included and optional items should be confirmed before booking."
+      },
+      {
+        "q": "Are photos and videos included?",
+        "a": "Underwater photography may be available as an additional service. Ask the team to confirm availability and price."
+      },
+      {
+        "q": "Which languages are available?",
+        "a": "Guidance may be available in English, Russian, Italian and Arabic, subject to team availability."
+      },
+      {
+        "q": "Do you offer shore and boat diving?",
+        "a": "Yes. Available options depend on your level, weather, daily schedules and availability."
+      },
+      {
+        "q": "Can families and groups book together?",
+        "a": "Customized options may be available for families, friends and groups with different diving levels."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to start your diving journey?",
+    "text": "Share your level and travel dates to receive the most suitable options and full package details.",
+    "primary": {
+      "label": "Get Availability & Price",
+      "href": "#booking"
+    },
+    "secondary": {
+      "label": "Continue on WhatsApp"
+    }
+  },
+  "footer": {
+    "about": "Diving courses, first-time experiences, shore dives and daily boat trips for different experience levels.",
+    "columns": [
+      {
+        "title": "Courses",
+        "links": [
+          {
+            "label": "Open Water",
+            "href": "#open-water"
+          },
+          {
+            "label": "Advanced",
+            "href": "#training"
+          },
+          {
+            "label": "EFR",
+            "href": "#training"
+          },
+          {
+            "label": "Rescue Diver",
+            "href": "#training"
+          }
+        ]
+      },
+      {
+        "title": "Experiences",
+        "links": [
+          {
+            "label": "Discover Scuba",
+            "href": "#experiences"
+          },
+          {
+            "label": "Shore Dives",
+            "href": "#experiences"
+          },
+          {
+            "label": "Boat Trips",
+            "href": "#experiences"
+          },
+          {
+            "label": "Custom Packages",
+            "href": "#contact"
+          }
+        ]
+      }
+    ],
+    "contactTitle": "Contact",
+    "copyright": "© 2026 Aqua Fun Diving. All rights reserved.",
+    "legal": "Privacy · Booking Policy · Cancellation · Terms"
+  },
+  "ui": {
+    "bookYourDive": "Book Your Dive",
+    "bookNow": "Book Now",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu",
+    "fullName": "Full name",
+    "namePlaceholder": "Your name",
+    "divingLevel": "Diving level",
+    "interestedService": "Interested service",
+    "travelDate": "Travel date",
+    "nameRequired": "Please enter your name.",
+    "thanks": "Thank you! WhatsApp opened with your details.",
+    "comingSoon": "Coming soon",
+    "waAsk": "Hello Aqua Fun, I would like to ask about diving options.",
+    "waGreeting": "Hello Aqua Fun! I would like availability & price.",
+    "waName": "Name",
+    "waLevel": "Level",
+    "waService": "Service",
+    "waDate": "Travel date",
+    "waNotSet": "not set",
+    "emailLabel": "Email",
+    "mapsLabel": "Google Maps",
+    "mapsView": "View location",
+    "hoursLabel": "Working hours",
+    "whatsappLabel": "WhatsApp",
+    "addNumber": "+201044334422",
+    "addEmail": "info@aquafundiving.com",
+    "addLink": "[Add link]",
+    "confirm": "09:00 - 22:00",
+    "galleryClose": "Close",
+    "galleryPrev": "Previous",
+    "galleryNext": "Next",
+    "galleryPlay": "Play video",
+    "galleryOpenitem": "Open",
+    "galleryOf": "of",
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "goToSlide": "Go to slide",
+    "offerUntil": "Valid until",
+    "requiredNote": "Required fields",
+    "phoneLabel": "Phone / WhatsApp",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Anything else we should know?",
+    "nameMin": "Your name must be at least 2 characters.",
+    "phoneRequired": "Please enter your phone number.",
+    "phoneInvalid": "Please enter a valid phone number (7–15 digits; +, spaces, dashes and brackets are allowed).",
+    "emailInvalid": "Please enter a valid email address, or leave this field empty.",
+    "messageMax": "Your message must be 1000 characters or fewer.",
+    "sending": "Sending…",
+    "sendError": "Sorry, we couldn't send your request. Please try again, or contact us on WhatsApp.",
+    "retry": "Try again"
+  },
+  "thankYou": {
+    "eyebrow": "Request received",
+    "title": "Thank you! Your request has been sent.",
+    "text": "Our team will review your details and get back to you as soon as possible.",
+    "back": "Back to home"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "See the Red Sea through our guests' eyes",
+    "text": "Photos and videos from dives, courses and boat trips. Tap any item to view it full screen.",
+    "filters": {
+      "all": "All",
+      "image": "Photos",
+      "video": "Videos"
+    },
+    "items": [
+      {
+        "type": "image",
+        "title": "Colorful reef life",
+        "category": "Shore dive",
+         "thumb": "gallery/photo-1.jpg",
+        "src": "gallery/photo-1.jpg"
+      },
+      {
+        "type": "video",
+        "title": "Your first dive",
+        "category": "Discover Scuba",
+         "thumb": "gallery/photo-2.jpg",
+        "src": "gallery/sample-video.mp4"
+      },
+      {
+        "type": "image",
+        "title": "Instructor briefing",
+        "category": "Training",
+        "thumb": "gallery/photo-3.jpg",
+        "src": "gallery/photo-3.jpg"
+      },
+      {
+        "type": "image",
+        "title": "Turtle encounter",
+        "category": "Boat trip",
+         "thumb": "gallery/photo-4.jpg",
+        "src": "gallery/photo-4.jpg"
+      },
+      {
+        "type": "video",
+        "title": "Boat day highlights",
+        "category": "Boat trip",
+         "thumb": "gallery/photo-5.jpg",
+        "src": "gallery/sample-video2.mp4"
+      },
+      {
+        "type": "image",
+        "title": "Equipment check",
+        "category": "Training",
+        "thumb": "gallery/photo-6.jpg",
+        "src": "gallery/photo-6.jpg"
+      },
+      {
+        "type": "image",
+        "title": "Coral gardens",
+        "category": "Shore dive",
+        "thumb": "gallery/photo-7.jpg",
+        "src": "gallery/photo-7.jpg"
+      },
+      {
+        "type": "video",
+        "title": "Open Water course",
+        "category": "Training",
+         "thumb": "gallery/photo-8.jpg",
+        "src": "gallery/sample-video3.mp4"
+      },
+      {
+        "type": "image",
+        "title": "Sunset at the dock",
+        "category": "Boat trip",
+         "thumb": "gallery/photo-9.jpg",
+        "src": "gallery/photo-9.jpg"
+      }
+    ],
+    "empty": "No items to show."
+  },
+  "contact": {
+    "eyebrow": "Contact us",
+    "title": "Ready to start your diving journey?",
+    "text": "Share your level and travel dates to receive the most suitable options and full package details.",
+    "whatsapp": "Continue on WhatsApp",
+    "detailsTitle": "Prefer to talk directly?"
+  }
+}

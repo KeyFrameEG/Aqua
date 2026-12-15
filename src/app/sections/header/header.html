@@ -1,0 +1,26 @@
+<div class="topbar"><div class="container">
+  <span>{{ data()!.site.tagline }}</span>
+  <div class="topbar-right">
+  <af-social variant="top" />
+  <div class="langs">
+    @for (l of data()!.site.languages; track l) {
+      <a href="#" [class.active]="lang() === l.toLowerCase()" [class.disabled]="!available(l)" [attr.title]="available(l) ? null : ui()['comingSoon']" [attr.lang]="l.toLowerCase()" (click)="$event.preventDefault(); setLang(l)">{{ l }}</a>
+    }
+  </div>
+  </div>
+</div></div>
+<nav class="nav"><div class="container nav-inner">
+  <a class="brand" routerLink="/" fragment="home">
+    <img class="brand-logo" src="img/logo-emblem.png" alt="Aqua Fun logo">
+    <span>{{ data()!.site.brand }}<small>{{ data()!.site.brandSub }}</small></span>
+  </a>
+  <div class="nav-links" [class.open]="open()">
+    @for (n of data()!.nav; track n.href) {
+      <a routerLink="/" [fragment]="n.href.slice(1)" (click)="open.set(false)">{{ n.label }}</a>
+    }
+  </div>
+  <div class="nav-actions">
+    <a class="btn btn-primary" routerLink="/" fragment="contact">{{ ui()['bookYourDive'] }}</a>
+    <button class="menu-btn" type="button" (click)="open.set(!open())" [attr.aria-label]="ui()['menu']" [attr.aria-expanded]="open()">{{ open() ? '✕' : '☰' }}</button>
+  </div>
+</div></nav>

@@ -1,0 +1,16 @@
+<section class="section course" id="open-water"><div class="container course-grid">
+  <aside class="course-panel">
+    <span class="eyebrow">{{ data().eyebrow }}</span><h3>{{ data().title }}</h3><p>{{ data().text }}</p>
+    <div class="info-list">@for (i of data().info; track i.k) { <div class="info-item"><span>{{ i.k }}</span><span>{{ i.v }}</span></div> }</div>
+    <a class="btn btn-primary" [href]="data().cta.href" style="margin-top:24px">{{ data().cta.label }}</a>
+  </aside>
+  <div><div class="learn-card">
+    <h3>{{ data().learnTitle }}</h3>
+    <div class="learn-grid">@for (l of data().learn; track l) { <div>{{ l }}</div> }</div>
+    <div class="steps">
+      @for (s of data().steps; track s.title; let i = $index) {
+        <div class="step"><span class="step-num">{{ i + 1 }}</span><div><h4>{{ s.title }}</h4><p>{{ s.text }}</p></div></div>
+      }
+    </div>
+  </div></div>
+</div></section>

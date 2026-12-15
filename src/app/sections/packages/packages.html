@@ -1,0 +1,8 @@
+<section class="section"><div class="container package-grid">
+  <div class="package-visual">@for (f of data().floating; track f.title) { <div class="float-card"><b>{{ f.title }}</b><span>{{ f.text }}</span></div> }</div>
+  <div>
+    <div class="section-head"><span class="eyebrow">{{ data().eyebrow }}</span><h2>{{ data().title }}</h2><p>{{ data().text }}</p></div>
+    <div class="package-list">@for (p of data().items; track p.title) { <div class="package-item"><h3>{{ p.title }}</h3><p>{{ p.text }}</p></div> }</div>
+    <a class="btn btn-primary" [href]="data().cta.href" style="margin-top:24px">{{ data().cta.label }}</a>
+  </div>
+</div></section>

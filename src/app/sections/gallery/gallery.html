@@ -1,0 +1,44 @@
+<section class="section gallery" id="gallery"><div class="container">
+  <div class="section-head"><span class="eyebrow">{{ data().eyebrow }}</span><h2>{{ data().title }}</h2><p>{{ data().text }}</p></div>
+
+  <div class="gallery-filters" role="tablist">
+    @for (k of filterKeys(); track k) {
+      <button type="button" role="tab" class="chip" [class.active]="filter() === k" [attr.aria-selected]="filter() === k" (click)="setFilter(k)">{{ data().filters[k] }}</button>
+    }
+  </div>
+
+  @if (items().length) {
+    <div class="gallery-grid">
+      @for (it of items(); track it.thumb + it.title; let i = $index) {
+        <button type="button" class="g-item" [class.is-video]="it.type === 'video'" (click)="open(i, $event)"
+                [attr.aria-label]="ui()['galleryOpen'] + ': ' + it.title">
+          <img [src]="it.thumb" [alt]="it.title" loading="lazy">
+          @if (it.type === 'video') { <span class="g-play" aria-hidden="true">▶</span> }
+          <span class="g-cap"><small>{{ it.category }}</small><b>{{ it.title }}</b></span>
+        </button>
+      }
+    </div>
+  } @else {
+    <p class="g-empty">{{ data().empty }}</p>
+  }
+</div></section>
+
+@if (current(); as it) {
+  <div class="g-modal" role="dialog" aria-modal="true" [attr.aria-label]="it.title" (click)="close()">
+    <button #closeBtn type="button" class="g-btn g-close" [attr.aria-label]="ui()['galleryClose']" (click)="close()">✕</button>
+    @if (items().length > 1) {
+      <button type="button" class="g-btn g-prev" [attr.aria-label]="ui()['galleryPrev']" (click)="step(-1); $event.stopPropagation()">‹</button>
+      <button type="button" class="g-btn g-next" [attr.aria-label]="ui()['galleryNext']" (click)="step(1); $event.stopPropagation()">›</button>
+    }
+    <figure class="g-stage" (click)="$event.stopPropagation()">
+      @if (it.type === 'video') {
+        @for (v of [it.src]; track v) {
+          <video controls autoplay playsinline preload="metadata" [src]="v" [poster]="it.thumb"></video>
+        }
+      } @else {
+        <img [src]="it.src" [alt]="it.title">
+      }
+      <figcaption><b>{{ it.title }}</b><span>{{ it.category }} · {{ (openIndex() ?? 0) + 1 }} {{ ui()['galleryOf'] }} {{ items().length }}</span></figcaption>
+    </figure>
+  </div>
+}

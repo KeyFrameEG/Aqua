@@ -1,0 +1,58 @@
+<section class="section contact" id="contact"><div class="container contact-grid">
+  <div class="contact-info">
+    <span class="eyebrow">{{ data()!.contact.eyebrow }}</span>
+    <h2>{{ data()!.contact.title }}</h2>
+    <p>{{ data()!.contact.text }}</p>
+    <a class="btn btn-primary" href="#" (click)="wa($event)">{{ data()!.contact.whatsapp }}</a>
+    <div class="contact-list">
+      <h3>{{ data()!.contact.detailsTitle }}</h3>
+      <div><span>{{ ui()['whatsappLabel'] }}</span><b dir="ltr">{{ site().whatsappNumber || ui()['addNumber'] }}</b></div>
+      <div><span>{{ ui()['emailLabel'] }}</span><b>{{ site().email || ui()['addEmail'] }}</b></div>
+      <div><span>{{ ui()['hoursLabel'] }}</span><b>{{ site().workingHours || ui()['confirm'] }}</b></div>
+      @if (site().mapsLink) { <div><span>{{ ui()['mapsLabel'] }}</span><a [href]="site().mapsLink" target="_blank" rel="noopener"><b>{{ ui()['mapsView'] }}</b></a></div> }
+    </div>
+  </div>
+
+  <form class="booking-card" id="booking" [formGroup]="form" novalidate (ngSubmit)="submit()" [attr.aria-busy]="status() === 'sending'">
+    <h3>{{ data()!.booking.title }}</h3>
+    <p>{{ data()!.booking.text }}</p>
+    <p class="form-note"><span class="req" aria-hidden="true">*</span> {{ ui()['requiredNote'] }}</p>
+    <div class="form-grid">
+      <div class="field"><label for="f-name">{{ ui()['fullName'] }}<span class="req" aria-hidden="true">*</span></label>
+        <input id="f-name" type="text" formControlName="name" autocomplete="name" [placeholder]="ui()['namePlaceholder']"
+               aria-required="true" [attr.aria-invalid]="showError('name')" [attr.aria-describedby]="showError('name') ? 'f-name-err' : null">
+        @if (showError('name')) { <small class="field-error" id="f-name-err">{{ hasError('name', 'required') ? ui()['nameRequired'] : ui()['nameMin'] }}</small> }
+      </div>
+      <div class="field"><label for="f-phone">{{ ui()['phoneLabel'] }}<span class="req" aria-hidden="true">*</span></label>
+        <input id="f-phone" type="tel" formControlName="phone" inputmode="tel" autocomplete="tel" placeholder="+00 000 000 000"
+               aria-required="true" [attr.aria-invalid]="showError('phone')" [attr.aria-describedby]="showError('phone') ? 'f-phone-err' : null">
+        @if (showError('phone')) { <small class="field-error" id="f-phone-err">{{ hasError('phone', 'required') ? ui()['phoneRequired'] : ui()['phoneInvalid'] }}</small> }
+      </div>
+      <div class="field"><label for="f-email">{{ ui()['emailLabel'] }}</label>
+        <input id="f-email" type="email" formControlName="email" autocomplete="email" [placeholder]="ui()['emailPlaceholder']"
+               [attr.aria-invalid]="showError('email')" [attr.aria-describedby]="showError('email') ? 'f-email-err' : null">
+        @if (showError('email')) { <small class="field-error" id="f-email-err">{{ ui()['emailInvalid'] }}</small> }
+      </div>
+      <div class="field"><label for="f-date">{{ ui()['travelDate'] }}</label>
+        <input id="f-date" type="date" formControlName="date"></div>
+      <div class="field"><label for="f-level">{{ ui()['divingLevel'] }}</label>
+        <select id="f-level" formControlName="level">@for (l of data()!.booking.levels; track l) { <option [value]="l">{{ l }}</option> }</select></div>
+      <div class="field"><label for="f-service">{{ ui()['interestedService'] }}</label>
+        <select id="f-service" formControlName="service">@for (s of data()!.booking.services; track s) { <option [value]="s">{{ s }}</option> }</select></div>
+      <div class="field full"><label for="f-message">{{ ui()['messageLabel'] }}</label>
+        <textarea id="f-message" formControlName="message" rows="4" [placeholder]="ui()['messagePlaceholder']"
+                  [attr.aria-invalid]="showError('message')" [attr.aria-describedby]="showError('message') ? 'f-message-err' : null"></textarea>
+        @if (showError('message')) { <small class="field-error" id="f-message-err">{{ ui()['messageMax'] }}</small> }
+      </div>
+      <div class="sr-only" aria-hidden="true"><input id="f-website" type="text" name="website" formControlName="website" tabindex="-1" autocomplete="off"></div>
+      <div class="field full"><button class="btn btn-primary" type="submit" [disabled]="status() === 'sending'">
+        @if (status() === 'sending') { <span class="btn-spinner" aria-hidden="true"></span>{{ ui()['sending'] }} } @else { {{ data()!.booking.button }} }
+      </button></div>
+    </div>
+    <div class="sr-only" role="status">{{ status() === 'sending' ? ui()['sending'] : '' }}</div>
+    @if (status() === 'error') {
+      <div class="form-error" role="alert"><span>{{ ui()['sendError'] }}</span>
+        <button class="btn btn-outline" type="button" (click)="submit()">{{ ui()['retry'] }}</button></div>
+    }
+  </form>
+</div></section>

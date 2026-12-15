@@ -1,0 +1,36 @@
+<section class="hero" id="home" aria-roledescription="carousel"
+         (mouseenter)="paused.set(true)" (mouseleave)="paused.set(false)"
+         (focusin)="paused.set(true)" (focusout)="paused.set(false)"
+         (touchstart)="swipeStart($event)" (touchend)="swipeEnd($event)">
+  <div class="snow" aria-hidden="true" [class.on]="slides()[index()].type === 'offer'"></div>
+  <div class="container hero-slides">
+    @for (s of slides(); track $index; let i = $index) {
+      <div class="slide" [class.active]="i === index()" [class.slide-offer]="s.type === 'offer'"
+           role="group" aria-roledescription="slide" [attr.aria-label]="(i + 1) + ' / ' + slides().length" [attr.aria-hidden]="i !== index()">
+        <div class="hero-copy">
+          @if (s.type === 'offer') { <span class="offer-badge">{{ s.badge }}</span> }
+          @else { <span class="eyebrow">{{ s.eyebrow }}</span> }
+          @if (i === 0) { <h1>{{ s.title }}</h1> } @else { <h2 class="slide-title">{{ s.title }}</h2> }
+          <p>{{ s.text }}</p>
+          @if (s.note) { <div class="offer-note"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M16 3v4M8 3v4M4 11h16"/></svg>{{ s.note }}</div> }
+          <div class="hero-actions">
+            <a class="btn btn-primary" [href]="s.cta.href">{{ s.cta.label }}</a>
+            @if (s.cta2.action === 'whatsapp') { <a class="btn btn-light" href="https://wa.me/201044334422" target="_blank">{{ s.cta2.label }}</a> }
+            @else { <a class="btn btn-light" [href]="s.cta2.href">{{ s.cta2.label }}</a> }
+          </div>
+          @if (s.trust) { <div class="trust-row">@for (t of s.trust; track t) { <span>{{ t }}</span> }</div> }
+        </div>
+      </div>
+    }
+  </div>
+
+  <div class="container hero-controls">
+    <button type="button" class="hc-btn hc-prev" (click)="go(index() - 1)" [attr.aria-label]="ui()['prevSlide']">‹</button>
+    <div class="hc-dots">
+      @for (s of slides(); track $index; let i = $index) {
+        <button type="button" class="hc-dot" [class.active]="i === index()" (click)="go(i)" [attr.aria-label]="ui()['goToSlide'] + ' ' + (i + 1)" [attr.aria-current]="i === index()"></button>
+      }
+    </div>
+    <button type="button" class="hc-btn hc-next" (click)="go(index() + 1)" [attr.aria-label]="ui()['nextSlide']">›</button>
+  </div>
+</section>
