@@ -4,8 +4,8 @@
 export const environment = {
   production: true,
   emailjs: {
-    serviceId: 'YOUR_SERVICE_ID',
-    templateId: 'YOUR_TEMPLATE_ID',
-    publicKey: 'YOUR_PUBLIC_KEY',
+    serviceId: 'service_hnbybq7',
+    templateId: 'template_2eviumw',
+    publicKey: 'wOEFjRyXwrKEnxqh2',
   },
 };

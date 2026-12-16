@@ -1,0 +1,9 @@
+# SPA fallback for Apache / LiteSpeed / Plesk (Linux).
+# Requests that are not a real file or folder (e.g. /thank-you) are served index.html,
+# so refreshing or opening an app route directly does not return 404.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>
